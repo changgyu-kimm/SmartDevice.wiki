@@ -3,7 +3,8 @@
     * 아두이노 설치 경로
     * 아두이노 실행 모습
 * ESP32 연결    
-* LED 실습    
+* LED 실습  
+    * 에러 수정  
 
 ## 아두이노 설치 
 * 아두이노 설치 경로 
@@ -11,7 +12,7 @@ https://www.arduino.cc/en/software
 ![아두이노 설치 1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4576a3b7-54a1-46aa-916e-ab8d29988d0b)    
 
 * 아두이노 실행 모습    
-![아두이노 설치 후 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/df62f317-85f2-4f49-8a51-71568424f124)    
+![아두이노 설치 후 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a3bdb8e7-d699-443e-9ba7-69b46529506c)    
 
 ## ESP32 연결
 
@@ -30,6 +31,21 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json﻿
 ![포트선택](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/109c5c8d-5bb1-4875-bb3a-cb8376723fb2)    
 
 # LED 실습
+* LED 점멸 실습    
+![LED 점멸 실습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/d6ee1a71-0770-4db9-b39b-ed4bb18fd8fc)    
+* 실습 코드 컴파일   
+![컴파일](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/c1158e91-5c01-4714-80f2-885af148869d)    
+* 컴파일 완료 후 모습    
+![컴파일완료](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/81ac52f0-e8d9-42f0-bb0e-ce99a7fe06d3)    
+* 코드 업로드    
+![업로드](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/99b6bfc6-1392-4aa7-a132-ed8d744ffbb5)
+* 업로드 전 ESP32의 모습    
+![실습전 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/9ed7a519-0db8-477d-bf9b-d4e70da10d58)    
+* 업로드 후 ESP32의 모습    
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/35ab1464-c92b-46b7-bbb6-022512ef536e    
+
+
+
 
 
 
