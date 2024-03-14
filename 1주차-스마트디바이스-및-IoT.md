@@ -5,8 +5,7 @@
     * 스마트디바이스 구성 및 구성요소
 * IoT?   
     * IoT(Internet of Things)란?   
-    * IoT 구성 및 구성요소    
-* CPU    
+    * IoT 구성 및 구성요소       
 * 1주차를 마치며.   
 
 # 스마트 디바이스(Smart Device)
