@@ -1,3 +1,3 @@
 ## SmartDevicePractice 주차별 보고서
 * 1주차 : [스마트디바이스, IoT, CPU]([https://github.com/changgyu-kimm/SmartDevice/wiki/1,2-주차-스마트디바이스,-IoT,-CPU](https://github.com/changgyu-kimm/SmartDevice/wiki/1,2-%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4,-IoT,-CPU))
-* 2주차 : [아두이노 IDE 설치, ESP32 연결]([https://github.com/changgyu-kimm/SmartDevice/wiki/2주차-아두이노IDE-설치,-ESP32-연결,-LED-실습](https://github.com/changgyu-kimm/SmartDevice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8IDE-%EC%84%A4%EC%B9%98,-ESP32-%EC%97%B0%EA%B2%B0,-LED-%EC%8B%A4%EC%8A%B5))
+* 2주차 : [아두이노 IDE 설치, ESP32 연결, LED 실습]([https://github.com/changgyu-kimm/SmartDevice/wiki/2주차-아두이노IDE-설치,-ESP32-연결,-LED-실습](https://github.com/changgyu-kimm/SmartDevice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8IDE-%EC%84%A4%EC%B9%98,-ESP32-%EC%97%B0%EA%B2%B0,-LED-%EC%8B%A4%EC%8A%B5))
