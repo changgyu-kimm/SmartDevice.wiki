@@ -49,7 +49,7 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json﻿
 * 업로드 전 ESP32의 모습    
 ![실습전 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/9ed7a519-0db8-477d-bf9b-d4e70da10d58)    
 * 업로드 후 ESP32의 모습    
-[실습결과](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/d85c6670-2820-4635-9201-810b6ae99363)
+![실습결과1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/da8a36e8-2792-4f47-ab10-e1ef951281ab)
 
 ## 에러 발생과 해결    
 ![예제 오류 발생](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4e209fe3-fccf-4624-95bb-330d4950110c)    
