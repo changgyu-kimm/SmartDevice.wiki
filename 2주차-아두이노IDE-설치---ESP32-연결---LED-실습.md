@@ -2,9 +2,12 @@
 * 아두이노IDE 설치    
     * 아두이노 설치 경로
     * 아두이노 실행 모습
+* 드라이버 설치
+    * 드라이버 설치 경로    
 * ESP32 연결    
 * LED 실습  
     * 에러 수정  
+* 마치며...    
 
 ## 아두이노 설치 
 * 아두이노 설치 경로 
@@ -12,10 +15,14 @@ https://www.arduino.cc/en/software
 ![아두이노 설치 1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4576a3b7-54a1-46aa-916e-ab8d29988d0b)    
 
 * 아두이노 실행 모습    
-![아두이노 설치 후 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a3bdb8e7-d699-443e-9ba7-69b46529506c)    
+![아두이노 설치 후 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a3bdb8e7-d699-443e-9ba7-69b46529506c) 
+
+## 드라이버 설치
+    * 설치 경로 : https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads    
+![드라이버 설치경로](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/3b7bfc95-3123-4b0f-95a5-eb8dc9cbdafa)    
+    * 드라이버는 드라이버에 관한 오류 발생 시 설치!!!    
 
 ## ESP32 연결
-
 1. 아두이노 설정 (단축기 : command + , )    
 ![아두이노 설정](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/61d521c0-8df5-4cdd-9667-4c998cf765a6)    
 2. 추가보드관리자 URL 입력    
@@ -42,7 +49,23 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json﻿
 * 업로드 전 ESP32의 모습    
 ![실습전 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/9ed7a519-0db8-477d-bf9b-d4e70da10d58)    
 * 업로드 후 ESP32의 모습    
-https://github.com/changgyu-kimm/SmartDevice/assets/163235099/35ab1464-c92b-46b7-bbb6-022512ef536e    
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/3d0c1c21-0980-4cc1-97b1-72eb35750dfa
+
+## 에러 발생과 해결    
+![예제 오류 발생](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4e209fe3-fccf-4624-95bb-330d4950110c)    
+* 코드 컴파일 에러 발생    
+![에러발생코드](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/04aa0813-6377-45ae-9943-9e5ca68bee6b)    
+* 문제의 에러 코드    
+![에러수정코드](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/82d9a1d7-d246-4c19-b470-52da924ca01b)    
+* 에러 코드 수정    
+![컴파일](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/c7eb8597-2927-42d1-99ba-93edc8fd8b88)
+* 에러 코드 수정 후 컴파일    
+
+# 마치며...   
+* 처음으로 다루어보는 기계와 프로그램에 당황했지만, 스스로 그 문제를 해결해 가며 그 문제를 해결하고 마지막에는 결과물을 확인할 수 있었다.   
+   많은 시행착오를 겪으며 많은 것을 배웠다고 생각한다.
+
+
 
 
 
