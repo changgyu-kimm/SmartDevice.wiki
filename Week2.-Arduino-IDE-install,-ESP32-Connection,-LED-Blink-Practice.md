@@ -10,7 +10,7 @@
     * 에러 수정  
 * 마치며...    
 
-## 아두이노 설치 
+# 아두이노 설치 
 * 아두이노 설치 경로 
 https://www.arduino.cc/en/software
 ![아두이노 설치 1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4576a3b7-54a1-46aa-916e-ab8d29988d0b)    
@@ -18,12 +18,12 @@ https://www.arduino.cc/en/software
 * 아두이노 실행 모습    
 ![아두이노 설치 후 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a3bdb8e7-d699-443e-9ba7-69b46529506c) 
 
-## 드라이버 설치
+# 드라이버 설치
     * 설치 경로 : https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads    
 ![드라이버 설치경로](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/3b7bfc95-3123-4b0f-95a5-eb8dc9cbdafa)    
     * 드라이버는 드라이버에 관한 오류 발생 시 설치!!!    
 
-## ESP32 연결
+# ESP32 연결
 1. 아두이노 설정 (단축기 : command + , )    
 ![아두이노 설정](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/61d521c0-8df5-4cdd-9667-4c998cf765a6)    
 2. 추가보드관리자 URL 입력    
