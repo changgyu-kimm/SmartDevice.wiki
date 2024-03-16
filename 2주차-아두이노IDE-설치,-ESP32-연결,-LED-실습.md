@@ -6,6 +6,7 @@
     * 드라이버 설치 경로    
 * ESP32 연결    
 * LED 실습  
+    * 실습코드    
     * 에러 수정  
 * 마치며...    
 
@@ -50,6 +51,22 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json﻿
 ![실습전 모습](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/9ed7a519-0db8-477d-bf9b-d4e70da10d58)    
 * 업로드 후 ESP32의 모습    
 ![실습결과1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/da8a36e8-2792-4f47-ab10-e1ef951281ab)
+
+## 실습코드    
+int LED_BUILTIN = 2;  // LED_BUILTIN 변수 선언, 값 할당
+
+void setup() {
+  
+  pinMode(LED_BUILTIN, OUTPUT);  // pinMode() 함수사용
+}
+
+
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);   // digitalWrite() 함수 사용 으로 지정된에 신호 전송 , HIGHT 는 LED를 킨다.
+  delay(1000);  // 프로그램을 1000밀리초(1초) 지연                     
+  digitalWrite(LED_BUILTIN, LOW);    // digitalWrite() 함수 사용 으로 지정된에 신호 전송 , LOW 는 LED를 끈다.
+  delay(1000);                      
+}    
 
 ## 에러 발생과 해결    
 ![예제 오류 발생](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4e209fe3-fccf-4624-95bb-330d4950110c)    
