@@ -67,21 +67,159 @@
     * PWM 신호를 생성하고 제어하는데 사용.     
     * 주로 LED의 밝기 제어나 모터 속도 제어 등에 사용.    
 
-# External LED Blink Practice     
-## 실습코드    
+# External LED Blink Practice       
+ 
+![외부 led 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/91c05a70-4956-4e09-8a16-3717996418e0)    
+* 실습 준비물    
+
+![외부 led 업로딩 전](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/8cfdb763-93a4-4fda-8994-7ba866808af0)    
+* 코드 업로드 전    
+
+
+
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/62a0ca3d-452d-467e-905c-aaf936178dc3    
+* 실습 결과
+     
+## 코드    
 const int ledPin = 4;    // led 핀 번호 설정
 
-void setup(){ // setup함수는 리셋을 누르거나 보드에 전원을 공급할 때 한 번 실행     
-  pinMode(ledPin, OUTPUT); // ledPin을 출력으로 설정    
+void setup(){ // setup함수는 리셋을 누르거나 보드에 전원을 공급할 때 한 번 실행    
+ 
+    pinMode(ledPin, OUTPUT); // ledPin을 출력으로 설정    
+
 }    
 
 void loop(){ // loop함수는 전원이 꺼질때까지 계속해서 실행         
-  digitalWrite(ledPin, HIGH); // ledPin에 HIGH 값 쓰기        
-  delay(1000); // 1초 기달리기    
-  digitalWrite(ledPin, LOW); // ledPin에 LOW 값 쓰기    
-  delay(1000);    
+
+    digitalWrite(ledPin, HIGH); // ledPin에 HIGH 값 쓰기       
+ 
+    delay(1000); // 1초 기달리기    
+
+    digitalWrite(ledPin, LOW); // ledPin에 LOW 값 쓰기    
+
+    delay(1000);    
 }     
 
-![외부 led 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/46f60b4b-2bbf-4931-910c-cd94fd6156c7)    
+# analogWrite Practice     
+
+![외부 led 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/1e95e5ba-a00c-4e7d-a4aa-f061604ad9b8)    
 * 실습전 준비물    
 
+![외부 led 업로딩 전](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/4ed3f3a2-bc10-45e5-a667-29520a45f44d)    
+* 코드 업로드 전    
+
+
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/0d5e61b8-e158-4353-beb1-c083dc4a57b9    
+* 실습 결과
+
+## 코드
+const int ledPin = 4; // 4는 GPIO에 해당    
+
+void setup(){     
+
+    pinMode(ledPin, OUTPUT);    
+
+}    
+
+void loop(){    
+
+    // led 밝기 증가.   
+
+    for(int i = 0; i <= 255; i++){    
+
+        analogWrite(ledPin,i);    
+
+        delay(15);    
+    }
+    // led 밝기 감소    
+
+    for(int i = 255; i >=0 ; i--){    
+
+        analogWrite(ledPin,i);    
+
+        delay(15);    
+    }        
+}    
+
+# Button Control Practice     
+![버튼 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/be7816e1-c988-4b49-86d4-f50ceb4cab93)
+
+* 실습 준비물    
+![버튼 업로딩 전](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/7e362c04-7bff-40ea-b266-58c9892b10c8)
+
+* 코드 업로드 전    
+
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/3e9b51a0-4181-4309-b69b-1a31e7a6ba74
+
+
+* 결과    
+
+## 코드   
+const int buttonPin = 33;// 버튼 핀의 번호    
+const int ledPin = 4;// LED 핀 번호    
+int buttonState = 0; // 버튼 상태를 읽기 위한 변수    
+
+void setup() {
+    
+    // LED 핀을 출력으로 초기화     
+
+    pinMode (ledPin, OUTPUT);     
+
+    // 푸시버튼 핀을 입력으로 초기화    
+
+    pinMode (buttonPin, INPUT);    
+
+}    
+
+void loop(){    
+
+    buttonState = digitalRead(buttonPin);    
+
+    if(buttonState == LOW){    
+   
+    digitalWrite(ledPin, HIGH);    
+   
+    }else{    
+   
+    digitalWrite(ledPin, LOW);    
+    }            
+}     
+
+# potValue Practice      
+![밝기제어 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/94e1fc7f-e1a6-4412-91dc-062c39580742)
+
+* 실습 준비물    
+![밝기제어 업로딩 전](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/2e23d15b-6112-4d49-9472-04173ac3085b)
+
+* 코드 업로드 전    
+
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/523b9905-43c0-419f-8ca1-94c6a09c1819
+
+
+* 결과    
+
+## 코드    
+const int potPin = 34; // 가변저항 모듈은 GPIO 34(아날로그 ADC1_CH6)에 연결    
+const int ledPin = 4; // led 모듈은 GPIO 4번에 연결    
+int potValue = 0; // 가변저항 값을 저장하기 위한 변수    
+
+void setup() {    
+
+    pinMode(potPin, INPUT);    
+
+    pinMode(potPin, OUTPUT);      
+}    
+
+void loop() {    
+
+    // 가변저항 값을 읽음    
+
+    potValue = analogRead(potPin);    
+
+    analogWrite(ledPin, map(potValue,0,4095,0,255));    
+
+    delay(500);    
+}    
+
+# 마치며...    
+* ESP32 Devkit에 대해 알아보고 공부하는 시간이 된 거 같다.
