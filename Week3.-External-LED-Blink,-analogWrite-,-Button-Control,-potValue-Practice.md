@@ -1,0 +1,87 @@
+# 목차
+* ESP32 Devkit
+    * ESP32 Devkit 에 대하여
+* External LED Blink Practice   
+    * 실습코드    
+    * 실습결과    
+* analogWrite Practice    
+    * 실습코드    
+    * 실습결과    
+* Button Control Practice    
+    * 실습코드    
+    * 실습결과    
+* potValue Practice    
+    * 실습코드    
+    * 실습결과    
+* 마치며...   
+
+
+# ESP32 Devkit    
+## ESP32 Devkit 에 대하여    
+* ESP32 Devkit은 EN, VIN, 3V3, GND 핀 입력 전용핀(34,35,36,39) 제외한 모든 핀을 디지털 출력으로 사용할 수 있다.    
+<img width="903" alt="스크린샷 2024-03-20 오후 6 47 23" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/6f525d38-e0eb-4ea7-a0df-916c5a6985aa">    
+ 
+* EN:    
+    * 활성화(Enable) 핀은 ESP32 모듈의 전원을 활성화 또는 비활성화하는데 사용. 
+    * 이 핀이 활성화되면 모듈이 동작하고, 비활성화되면 모듈이 꺼진다.
+
+* POWER(전원) :     
+    * ESP32 모듈에 전원을 제공.     
+    * 주로 3.3V 전원 공급이 필요.       
+    * 3V3:     
+        * 3.3V 핀은 모듈의 내부 전압을 나타냄.     
+        * 주로 외부 장치에 3.3V 전원을 제공하는데 사용.    
+    * VIN:    
+        * 전원 입력(Voltage Input) 핀은 모듈에 외부 전원을 제공하는데 사용.     
+        * 일반적으로 외부 전원 공급원이나 배터리 등으로부터 전원을 공급할 때 사용.    
+        * 주로 외부 장치에 5V 전원을 제공하는데 사용.    
+
+* GND (접지):     
+    * 전원의 접지(ground)를 제공. 
+    * 회로의 안정성을 위해 사용.   
+
+* GPIO (General Purpose Input/Output, 일반용도 입출력):    
+    * 디지털 입력 또는 출력으로 사용.     
+    * 주로 센서를 읽거나 외부 장치와 통신하는데 사용.    
+
+* I2C (Inter-Integrated Circuit, I2C 통신):    
+    * I2C 통신 프로토콜에 사용.    
+    * 다른 장치들과의 직렬 통신에 사용되며, 데이터를 전송하고 제어하는데 사용.    
+
+* UART (Universal AsynchronousReceiver-Transmitter, UART 통신):     
+    * UART 통신을 위해 사용.   
+    * 시리얼 통신을 통해 데이터를 다른 장치와 송수신하는데 사용.    
+
+* Analog input (아날로그 입력):    
+    * 아날로그 값을 읽기 위해 사용됩니다.    
+    * 주로 센서의 아날로그 출력을 읽거나, 주변 환경의 아날로그 신호를 측정하는데 사용.    
+
+* DAC (Digital-to-Analog Converter, 디지털-아날로그 변환):     
+    * 디지털 입력을 아날로그 신호로 변환하는데 사용.    
+    * 주로 오디오 출력이나 센서 조정 등에 사용.    
+
+* Input/Output (입력/출력):     
+    * 주로 디지털 입력 또는 출력으로 사용되며, 외부 장치와의 상호작용을 허용.   
+
+* PWM (Pulse Width Modulation, 펄스 폭 변조):    
+    * PWM 신호를 생성하고 제어하는데 사용.     
+    * 주로 LED의 밝기 제어나 모터 속도 제어 등에 사용.    
+
+# External LED Blink Practice     
+## 실습코드    
+const int ledPin = 4;    // led 핀 번호 설정
+
+void setup(){ // setup함수는 리셋을 누르거나 보드에 전원을 공급할 때 한 번 실행     
+  pinMode(ledPin, OUTPUT); // ledPin을 출력으로 설정    
+}    
+
+void loop(){ // loop함수는 전원이 꺼질때까지 계속해서 실행         
+  digitalWrite(ledPin, HIGH); // ledPin에 HIGH 값 쓰기        
+  delay(1000); // 1초 기달리기    
+  digitalWrite(ledPin, LOW); // ledPin에 LOW 값 쓰기    
+  delay(1000);    
+}     
+
+![외부 led 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/46f60b4b-2bbf-4931-910c-cd94fd6156c7)    
+* 실습전 준비물    
+
