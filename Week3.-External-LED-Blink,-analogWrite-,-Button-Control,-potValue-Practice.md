@@ -1,17 +1,21 @@
 # 목차
 * ESP32 Devkit
     * ESP32 Devkit 에 대하여
-* External LED Blink Practice   
+* External LED Blink Practice     
+    * 회로사진        
     * 실습코드    
     * 실습결과    
 * analogWrite Practice    
+    * 회로사진            
     * 실습코드    
     * 실습결과    
 * Button Control Practice    
+    * 회로사진        
     * 실습코드    
     * 실습결과    
-* potValue Practice    
-    * 실습코드    
+* potValue Practice     
+    * 회로사진         
+    * 실습코드      
     * 실습결과    
 * 마치며...   
 
@@ -68,7 +72,10 @@
     * 주로 LED의 밝기 제어나 모터 속도 제어 등에 사용.    
 
 # External LED Blink Practice       
+<img width="604" alt="스크린샷 2024-03-25 오후 9 00 13" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a8ff3585-f092-41bd-9324-c9c2655b251e">    
+
  
+*회로사진     
 ![외부 led 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/91c05a70-4956-4e09-8a16-3717996418e0)    
 * 실습 준비물    
 
@@ -101,7 +108,10 @@ void loop(){ // loop함수는 전원이 꺼질때까지 계속해서 실행
 }     
 
 # analogWrite Practice     
+<img width="604" alt="스크린샷 2024-03-25 오후 9 00 13" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/1284fa3c-bcf9-4a5f-b8be-7a70b013a670">    
 
+  
+*회로사진
 ![외부 led 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/1e95e5ba-a00c-4e7d-a4aa-f061604ad9b8)    
 * 실습전 준비물    
 
@@ -141,7 +151,11 @@ void loop(){
     }        
 }    
 
-# Button Control Practice     
+# Button Control Practice    
+<img width="789" alt="스크린샷 2024-03-25 오후 9 00 33" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/7fc70e13-9fc3-47e4-a4d9-6d1599855456">
+
+   
+*회로사진       
 ![버튼 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/be7816e1-c988-4b49-86d4-f50ceb4cab93)
 
 * 실습 준비물    
@@ -186,6 +200,10 @@ void loop(){
 }     
 
 # potValue Practice      
+
+<img width="803" alt="스크린샷 2024-03-25 오후 9 00 48" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/daf04a24-3723-40e1-91aa-75519dd05036">    
+
+*회로사진     
 ![밝기제어 실습전 준비물](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/94e1fc7f-e1a6-4412-91dc-062c39580742)
 
 * 실습 준비물    
