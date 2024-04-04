@@ -43,11 +43,28 @@
 https://github.com/changgyu-kimm/SmartDevice/assets/163235099/74792afa-2e23-41b0-936b-18c4f6a58934
 
 - - -
-### 과제    
+## 과제        
+### 과제1_글씨 크기 변경하기    
+* 수정한 코드    
+![과제1-1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/eed94c24-7ce7-44fe-96bb-a7d786232b6f)    
+* 결과    
+![과제1-2](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/79d02321-1039-4c49-a4b1-4d4a1618b713)    
+### 과제2_글씨 색상 변경하기    
+* 수정한 코드    
+![과제2-1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/41ebb86f-3584-4944-8aee-f61c66371307)
 
+* 결과    
+![과제2-2](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/457b27b1-2e91-4b03-9bac-16e800628199)
+
+### 과제3_글씨체 변경하기       
+* 수정한 코드    
+![과제3-1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/44b3f076-52fd-425f-8429-5393d0ff03c6)
+
+* 결과    
+![과제3-2](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/28253931-d484-47c2-9599-0f71d45ed4f5)
 
 - - -
-### 마치며...
+## 마치며...
 
 
  
