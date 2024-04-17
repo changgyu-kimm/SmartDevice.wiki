@@ -58,7 +58,20 @@
 
  
 ### DHT control web server
-#### 실습코드
+#### 실습회로도
+
+<img width="332" alt="6-2,3-1" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a20a1f53-931a-4d4b-b589-14d68393b048">
+
+#### 실습코드    
+
+<img width="1268" alt="6-3-코드1" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/a1548263-d007-46d5-bf2e-03132d0d40ae">
+
+<img width="1279" alt="6-3-코드2" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/2c13cb76-fc1c-4ced-b881-bae1624152a6">
+
+
 #### 실습결과
+
+![6-3-1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/d85493c3-312d-423a-8315-9f440a21377b)
+
 - - -
 # 마치며
