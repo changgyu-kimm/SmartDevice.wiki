@@ -8,4 +8,5 @@ SmartDevicePractice 주차별 보고서
 * 7주차. [Week07. Web Server‐2](https://github.com/changgyu-kimm/SmartDevice/wiki/Week07.-Web-Server%E2%80%902)
 * 8주차. [Week08. Web Server‐3](https://github.com/changgyu-kimm/SmartDevice/wiki/Week08.-Web-Server%E2%80%903)
 * 10주차. [MQTT](https://github.com/changgyu-kimm/SmartDevice/wiki/Week10.-MQTT)
-* 11주차. [Firebase](https://github.com/changgyu-kimm/SmartDevice/wiki/Week-11-%E2%80%90-Firebase)
+* 11주차. [Firebase](https://github.com/changgyu-kimm/SmartDevice/wiki/Week-11-%E2%80%90-Firebase)    
+* 12주차. [Week12. Arduino Cloud NTP](https://github.com/changgyu-kimm/SmartDevice/wiki/Week12.-Arduino-Cloud---NTP)
