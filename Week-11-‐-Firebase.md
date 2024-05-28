@@ -2,10 +2,11 @@
 * 데이터베이스
 * Firebase
 * 실습
-    * 1
-    * 2
-    * 3
-    * 4
+    * Firebase 프로젝트 만들기    
+    * ESP32_LED
+    * 빛 감지 센서값 읽기    
+    * 빛 센서값 데이터 로깅    
+    * Firebase의 데이터 활용
 - - -
 ## 데이터베이스(DataBase)
 * 정의    
@@ -119,4 +120,86 @@
 <img width="825" alt="설정17" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/e24f30a8-0561-42d3-a8d6-6ce06c0bc4f3">
 
 * 탭에서 웹 API키를 확인하고 복사. 
+
+## ESP32_LED
+
+* “Firebase ESP32 Client by Mobizt”를 검색하고 설치.   
+
+<img width="264" alt="설정18" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/46a3b17a-2cc7-4911-8539-4f54904b05e4">
+
+* 실습코드 
+
+<img width="631" alt="실습1_코드1" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/995f6912-56be-4981-b9a8-505b9040daad">
+
+<img width="593" alt="실습1_코드2" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/2654194b-55c3-410a-9f26-e033c846ce10">
+
+<img width="503" alt="실습1_코드3" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/c94c1ba2-72e9-4fc9-9c57-1c6cc995e343">
+
+* 실행 결과    
+   
+<img width="378" alt="실습1_시리얼모니터" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/3d1fad84-fb8f-4d5e-8b7b-f7838d9b2dc5">
+
+* 시리얼모니터    
+
+<img width="514" alt="실습1_LED0" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/dcb6b525-ce4a-424c-bddf-bb7318c1c3c1">
+
+<img width="521" alt="실습1_LED1" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/525597b7-a61c-42f5-9dc3-42f9c7adf550">
+
+https://github.com/changgyu-kimm/SmartDevice/assets/163235099/e4820444-24f7-4709-b767-81c910ba5d58
+
+* Firebase의 ledState 값에 따라 ESP32 내장 LED 점멸 확인 가능.   
+
+## 빛 감지 센서값 읽기
+
+* 회로도    
+
+<img width="735" alt="실습2_회로도" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/8b787803-5616-4f0f-8803-e80bb88d6efb">
+
+* 조도 센서(CdS)
+
+    * 빛의 양에 따라 저항이 달라짐.   
+    * ESP32가 저항값을 읽을 수 없기 때문에 저항을 전압으로 바꿔주는 회로 필요.    
+    * 아날로그 값인 전압을 ESP32에 내장된 ADC 모듈을 통해 디지털 값으로 변환 (34번 핀이 ADC 지원)    
+    * -> analogRead 함수로 디지털 값을 읽어옴.   
+
+
+<img width="410" alt="실습2_코드" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/00ab9eb2-db23-4a1b-875d-a797c95fbf94">
+
+* 실습 코드    
+
+<img width="406" alt="실습2_ 시리얼모니터" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/802178e0-497b-4634-97c4-4fab3783373a">
+
+* 실행결과 - 시리얼모니터    
+
+<img width="790" alt="실습2_시리얼플로터" src="https://github.com/changgyu-kimm/SmartDevice/assets/163235099/834dda3f-88fe-4674-bdd9-d90a3dfc888a">
+
+* 실행결과 - 시리얼플로터    
+
+## 빛 센서값 데이터 로깅    
+
+![실습3_코드1](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/cf808b4a-a237-40f4-ad8c-d4eecb40342c)
+
+![실습3_코드2](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/cb4e8636-597f-49f8-b14a-3b188cb53268)
+
+![실습3_코드3](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/9603c748-3651-4618-b0e3-888f3bb6249a)
+
+* 실습코드    
+
+![실습3_시리얼모니터](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/e2558bfd-0a9a-4843-9f74-6ae8e8de16dc)
+
+* 실습결과 - 시리얼모니터    
+
+![실습3_Firebase](https://github.com/changgyu-kimm/SmartDevice/assets/163235099/cbcf60aa-1751-4632-b615-13f1aaa21d22)
+
+* 실습결과 - Firebase 화면
+
+## Firebase의 데이터 활용    
+- 코드오류 문제로 추후 업데이트 하겠습니다.    
+
+
+
+
+
+
+
 
