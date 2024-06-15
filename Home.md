@@ -1,12 +1,12 @@
 SmartDevicePractice 주차별 보고서
 - - -
-* 1주차. [Week01. ESP32 Introduction](https://github.com/changgyu-kimm/SmartDevice/wiki/Week01.-ESP32-Introduction)    
+* 1주차. [ESP32 Introduction](https://github.com/changgyu-kimm/SmartDevice/wiki/Week01.-ESP32-Introduction)    
 * 2주차. [Arduino-IDE-Install](https://github.com/changgyu-kimm/SmartDevice/wiki/Week10.-MQTT)    
-* 3주차. [Week03. ESP32 GPIO I O](https://github.com/changgyu-kimm/SmartDevice/wiki/Week03.-ESP32-GPIO-I-O)
-* 4주차. [Week04. Bluetooth Communication](https://github.com/changgyu-kimm/SmartDevice/wiki/Week04.-Bluetooth-Communication)
+* 3주차. [ESP32 GPIO I O](https://github.com/changgyu-kimm/SmartDevice/wiki/Week03.-ESP32-GPIO-I-O)
+* 4주차. [Bluetooth Communication](https://github.com/changgyu-kimm/SmartDevice/wiki/Week04.-Bluetooth-Communication)
 * 5주차. [Week05. Web Server‐1](https://github.com/changgyu-kimm/SmartDevice/wiki/Week05.-Web-Server%E2%80%901)
-* 7주차. [Week07. Web Server‐2](https://github.com/changgyu-kimm/SmartDevice/wiki/Week07.-Web-Server%E2%80%902)
-* 8주차. [Week08. Web Server‐3](https://github.com/changgyu-kimm/SmartDevice/wiki/Week08.-Web-Server%E2%80%903)
+* 7주차. [Web Server‐2](https://github.com/changgyu-kimm/SmartDevice/wiki/Week07.-Web-Server%E2%80%902)
+* 8주차. [Web Server‐3](https://github.com/changgyu-kimm/SmartDevice/wiki/Week08.-Web-Server%E2%80%903)
 * 10주차. [MQTT](https://github.com/changgyu-kimm/SmartDevice/wiki/Week10.-MQTT)
 * 11주차. [Firebase](https://github.com/changgyu-kimm/SmartDevice/wiki/Week11-.--Firebase)    
 * 12주차. [Arduino-Cloud / NTP](https://github.com/changgyu-kimm/SmartDevice/wiki/Week12.-Arduino-Cloud---NTP)
