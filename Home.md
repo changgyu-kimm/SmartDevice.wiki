@@ -13,3 +13,4 @@ SmartDevicePractice 주차별 보고서
 * 12주차. [Arduino-Cloud / NTP](https://github.com/changgyu-kimm/SmartDevice/wiki/Week12.-Arduino-Cloud---NTP)
 * 13주차. [공공데이터 활용](https://github.com/changgyu-kimm/SmartDevice/wiki/Week13.-공공데이터-활용)
 * 14주차. [카카오톡으로 토양센서 값 전송하기](https://github.com/changgyu-kimm/SmartDevice/wiki/Week14.-카카오톡으로-토양-센서-값-전송하기)
+* 15주차. [JSON](https://github.com/changgyu-kimm/SmartDevice/wiki/Week15.-JSON)
